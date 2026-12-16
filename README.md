@@ -63,3 +63,5 @@ Please use the GitHub issues for support, feature requests and bug reports, or c
 This repository is a copy of https://github.com/viliusle/miniPaint (miniPaint), packaged so it can be added from the Crige marketplace. Install the packages with `npm ci`, then build with `npm run build`. The build writes `dist/bundle.js`, and `index.html` at the top of the repository is the page that is served.
 
 Licence: MIT. See the LICENSE file.
+
+The built files in `dist/` are committed. To rebuild them after changing the source, run `npm ci` and then `npm run build-app`.
